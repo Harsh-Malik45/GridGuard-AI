@@ -1,0 +1,15 @@
+Metric,Value
+Total Consumers,42372
+Training Consumers,33897
+Testing Consumers,8475
+Consumption Features,1034
+Original Missing Percentage,25.64
+Selected Imputation Method,Hybrid
+Imputation MAE,2.3284
+Imputation RMSE,13.0062
+Training Missing After,0
+Testing Missing After,0
+Original Zeros Preserved,5788603
+Overlapping Consumer IDs,0
+Missing Indicator Features,7
+Insufficient Data Training Consumers,10

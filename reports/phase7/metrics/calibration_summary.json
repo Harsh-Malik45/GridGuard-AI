@@ -1,0 +1,17 @@
+{
+    "method": "Sigmoid",
+    "raw_brier_score": 0.06357779456565206,
+    "calibrated_brier_score": 0.06219864954449509,
+    "brier_improvement_percent": 2.169224381844246,
+    "raw_log_loss": 0.22870824740251244,
+    "calibrated_log_loss": 0.2248093837323733,
+    "log_loss_improvement_percent": 1.704732432878724,
+    "raw_mean_probability": 0.10795028246977686,
+    "calibrated_mean_probability": 0.08296171505348252,
+    "actual_positive_rate": 0.08530973451327434,
+    "ece_bins": 10,
+    "ece_strategy": "uniform",
+    "raw_ece": 0.02265623634220045,
+    "calibrated_ece": 0.009600735691923191,
+    "ece_improvement_percent": 57.6243134697511
+}

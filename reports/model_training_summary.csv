@@ -1,0 +1,23 @@
+Metric,Value
+Training Consumers,33897
+Original Consumption Features,1034
+Engineered Features,123
+Class Imbalance Ratio,10.72
+Cross-Validation Folds,5
+Models Compared,8
+Feature Strategies,4
+Model Feature Combinations,32
+Total Model Fits,160
+Best Model,LightGBM
+Best Feature Strategy,All Features
+Best Mean Accuracy,0.9256
+Best Mean Precision,0.7123
+Best Mean Recall,0.2154
+Best Mean F1,0.3304
+Best Mean Average Precision,0.448
+Best Mean ROC AUC,0.8299
+Best Mean Balanced Accuracy,0.6036
+Best Mean MCC,0.3649
+Average Selected Features,140.0
+Experiment Time Minutes,8.12
+Held Out Test Used,False

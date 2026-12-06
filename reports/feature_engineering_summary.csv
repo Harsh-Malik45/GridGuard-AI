@@ -1,0 +1,24 @@
+Metric,Value
+Total Consumers,42372
+Training Consumers,33897
+Testing Consumers,8475
+Original Consumption Features,1034
+Engineered Features,123
+Feature Categories,9
+Feature Reduction Percentage,88.1
+Statistical Features,12
+Distribution Features,10
+Temporal Features,14
+Weekly Features,13
+Monthly Features,20
+Seasonal Features,11
+Rolling Features,21
+Anomaly Features,4
+Data Quality Features,18
+Constant Feature Candidates,0
+Highly Correlated Feature Pairs,930
+Features With Undefined Values,17
+Training Undefined Values,17743
+Insufficient Data Training Consumers,10
+Overlapping Consumer IDs,0
+Imputation Method,Hybrid

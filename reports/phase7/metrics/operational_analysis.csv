@@ -1,0 +1,15 @@
+Metric,Value
+total_consumers,8475.0
+actual_positive_consumers,723.0
+flagged_for_inspection,1616.0
+not_flagged,6859.0
+positive_labels_captured,438.0
+normal_consumers_flagged,1178.0
+positive_labels_missed,285.0
+normal_consumers_correctly_excluded,6574.0
+inspection_rate_percent,19.067846607669615
+positive_capture_rate_percent,60.58091286307054
+inspection_precision_percent,27.103960396039607
+random_expected_positives,137.86053097345132
+inspection_lift,3.1771239883324434
+inspections_per_positive,3.689497716894977

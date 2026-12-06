@@ -1,0 +1,18 @@
+Feature,Missing Count,Missing Percentage
+summer_winter_ratio,2416,7.127474407764699
+weekend_weekday_ratio,1744,5.144998082426174
+autocorrelation_lag_30,1737,5.124347287370564
+autocorrelation_lag_7,1698,5.009292857775025
+observed_cv,1690,4.985691949140042
+coefficient_of_variation,1686,4.973891494822551
+peak_to_average_ratio,1686,4.973891494822551
+monthly_cv,1686,4.973891494822551
+autocorrelation_lag_1,1686,4.973891494822551
+maximum_absolute_zscore,1686,4.973891494822551
+observed_mean,4,0.011800454317491224
+observed_std,4,0.011800454317491224
+observed_median,4,0.011800454317491224
+observed_min,4,0.011800454317491224
+observed_max,4,0.011800454317491224
+observed_total,4,0.011800454317491224
+imputation_mean_difference,4,0.011800454317491224

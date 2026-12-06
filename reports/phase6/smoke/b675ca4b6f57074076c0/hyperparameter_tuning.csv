@@ -1,0 +1,16 @@
+round,stage,model,strategy,ratio,params,mean,std
+outer1,tuning,LightGBM,smote_enn,0.5,{},0.22607674711048772,0.05104205005979158
+outer1,tuning,LightGBM,none,,{},0.19992226711097494,0.029500635129916256
+outer1,tuning,LightGBM,smote_enn,0.5,"{""colsample_bytree"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 8, ""min_child_samples"": 30, ""n_estimators"": 75, ""num_leaves"": 31, ""reg_alpha"": 1.0, ""reg_lambda"": 0.0, ""subsample"": 0.9}",0.22929218175264282,0.026823373867053784
+outer1,tuning,XGBoost,smote_enn,0.5,{},0.23194888845572267,0.02665684638317499
+outer1,tuning,XGBoost,none,,{},0.20583918603578888,0.02812554326448666
+outer1,tuning,XGBoost,weight,,"{""colsample_bytree"": 1.0, ""gamma"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 5, ""min_child_weight"": 1, ""n_estimators"": 125, ""reg_alpha"": 1.0, ""reg_lambda"": 1.0, ""subsample"": 0.9}",0.18984901385464528,0.016522778130800705
+outer1,tuning,HistGradientBoosting,smote_enn,0.5,{},0.2346720944218985,0.030328305926087516
+outer1,tuning,HistGradientBoosting,none,,{},0.2041087730449424,0.03295816820936618
+outer1,tuning,HistGradientBoosting,weight,,"{""l2_regularization"": 0.0, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 200, ""max_leaf_nodes"": 31, ""min_samples_leaf"": 60}",0.18923765168552847,0.03407073276565281
+final,tuning,LightGBM,none,,{},0.23991242605164642,0.023598200066831592
+final,tuning,LightGBM,none,,"{""colsample_bytree"": 0.85, ""learning_rate"": 0.05, ""max_depth"": -1, ""min_child_samples"": 60, ""n_estimators"": 75, ""num_leaves"": 15, ""reg_alpha"": 0.0, ""reg_lambda"": 0.0, ""subsample"": 0.75}",0.25232517812670857,0.015179214189847034
+final,tuning,XGBoost,none,,{},0.25924542669134937,0.013495749109988192
+final,tuning,XGBoost,weight,,"{""colsample_bytree"": 0.85, ""gamma"": 0.0, ""learning_rate"": 0.025, ""max_depth"": 7, ""min_child_weight"": 1, ""n_estimators"": 75, ""reg_alpha"": 0.0, ""reg_lambda"": 1.0, ""subsample"": 0.75}",0.2580893555190967,0.002610071841483828
+final,tuning,HistGradientBoosting,none,,{},0.24127269301676726,0.01801571851019889
+final,tuning,HistGradientBoosting,weight,,"{""l2_regularization"": 0.5, ""learning_rate"": 0.05, ""max_depth"": 8, ""max_iter"": 200, ""max_leaf_nodes"": 15, ""min_samples_leaf"": 30}",0.2238488513018259,0.026339142606599596

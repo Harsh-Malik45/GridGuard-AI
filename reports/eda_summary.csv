@@ -1,0 +1,15 @@
+Metric,Value
+Total Consumers,42372
+Total Columns,1036
+Consumption Features,1034
+Normal Consumers,38757
+Theft-labelled Consumers,3615
+Missing Percentage,25.64
+Imbalance Ratio,10.72
+Duplicate Rows,0
+Duplicate Consumer IDs,0
+Zero Readings,5788603
+Negative Readings,0
+Statistical Outliers,2117
+Starting Date,2014-01-01
+Ending Date,2016-10-31
