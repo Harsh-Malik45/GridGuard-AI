@@ -1,0 +1,125 @@
+{
+    "project": "GridGuard AI",
+    "phase": 10,
+    "phase_name": "FastAPI Backend Development",
+    "application_version": "1.0.0",
+    "generated_at": "2026-12-07T16:24:02.376994+00:00",
+    "environment": {
+        "python_version": "3.14.3",
+        "operating_system": "Windows"
+    },
+    "model": {
+        "run_id": "f1c0a0465ba049febd4f",
+        "classifier": "LightGBM",
+        "calibration": "sigmoid",
+        "decision_threshold": 0.11745158337609676,
+        "engineered_features": 123,
+        "processed_features": 140,
+        "model_retrained": false
+    },
+    "api": {
+        "framework": "FastAPI",
+        "total_endpoints": 10,
+        "endpoints": [
+            {
+                "method": "GET",
+                "path": "/health",
+                "name": "health_check"
+            },
+            {
+                "method": "GET",
+                "path": "/model-info",
+                "name": "model_information"
+            },
+            {
+                "method": "GET",
+                "path": "/schema",
+                "name": "input_schema"
+            },
+            {
+                "method": "GET",
+                "path": "/model-performance",
+                "name": "model_performance"
+            },
+            {
+                "method": "GET",
+                "path": "/feature-importance",
+                "name": "feature_importance"
+            },
+            {
+                "method": "GET",
+                "path": "/benchmarks",
+                "name": "benchmark_results"
+            },
+            {
+                "method": "POST",
+                "path": "/predict",
+                "name": "predict"
+            },
+            {
+                "method": "POST",
+                "path": "/predict-bulk",
+                "name": "predict_bulk"
+            },
+            {
+                "method": "POST",
+                "path": "/explain",
+                "name": "explain"
+            },
+            {
+                "method": "GET",
+                "path": "/",
+                "name": "root"
+            }
+        ],
+        "swagger_documentation": "/docs",
+        "redoc_documentation": "/redoc"
+    },
+    "input_configuration": {
+        "required_readings": 1034,
+        "minimum_observed_readings": 30,
+        "maximum_bulk_consumers": 1000,
+        "maximum_upload_size_mb": 20,
+        "maximum_concurrent_inference": 2
+    },
+    "testing": {
+        "total_tests": 38,
+        "passed": 38,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "success_rate": 100.0,
+        "execution_time_seconds": 17.479
+    },
+    "hardening": {
+        "request_validation": true,
+        "error_response_privacy": true,
+        "concurrency_protection": true,
+        "csv_schema_validation": true,
+        "upload_file_size_limit": true,
+        "insufficient_data_handling": true
+    },
+    "deployment_limitations": [
+        "Authentication pending",
+        "Rate limiting pending",
+        "Server-level request limits pending",
+        "Concurrent load testing pending",
+        "Clean environment verification pending",
+        "Real-world validation pending"
+    ],
+    "dependencies": {
+        "fastapi": "0.135.2",
+        "uvicorn": "0.42.0",
+        "pydantic": "2.12.5",
+        "python-multipart": "0.0.22",
+        "httpx": "0.29.0",
+        "pytest": "9.2.0",
+        "anyio": "4.13.0",
+        "numpy": "2.5.1",
+        "pandas": "3.0.5",
+        "scikit-learn": "1.9.1",
+        "lightgbm": "4.7.0",
+        "shap": "0.54.1",
+        "joblib": "1.6.0"
+    }
+}
