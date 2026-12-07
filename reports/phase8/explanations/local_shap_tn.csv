@@ -1,0 +1,141 @@
+Feature,Processed_Feature_Value,SHAP_Value,Absolute_SHAP,Impact
+zero_count,304.0,0.5109215390918135,0.5109215390918135,Increases model score
+consumption_trend,-0.0064290804,-0.46230825479134086,0.46230825479134086,Decreases model score
+longest_observed_zero_run,255.0,0.4002137530470036,0.4002137530470036,Increases model score
+min_consumption,0.0,-0.380023651293776,0.380023651293776,Decreases model score
+zscore_outlier_count,1.0,-0.24165668721624034,0.24165668721624034,Decreases model score
+monthly_min,0.0,-0.2032805964802114,0.2032805964802114,Decreases model score
+last_90_days_mean,0.0,-0.1979038189427749,0.1979038189427749,Decreases model score
+missing_count,155.0,-0.19425852388355364,0.19425852388355364,Decreases model score
+rolling_30_mean_min,0.0,-0.1738638502647292,0.1738638502647292,Decreases model score
+last_30_days_mean,0.0,-0.15260069631679413,0.15260069631679413,Decreases model score
+spring_std,2.8298347,0.15224801442648192,0.15224801442648192,Increases model score
+rolling_30_maximum_std,2.1613274,0.15029280138814666,0.15029280138814666,Increases model score
+kurtosis,-0.93769884,-0.13843654831549815,0.13843654831549815,Decreases model score
+rolling_90_mean_min,0.0,-0.12365868231068476,0.12365868231068476,Decreases model score
+autocorrelation_lag_7,0.83813417,-0.12166040301029381,0.12166040301029381,Decreases model score
+maximum_absolute_zscore,3.0091262,-0.11689665031847228,0.11689665031847228,Decreases model score
+rolling_7_mean_min,0.0,-0.10711123822554611,0.10711123822554611,Decreases model score
+observed_max,11.34,-0.10295125256702181,0.10295125256702181,Decreases model score
+observed_cv,0.8024159,0.08168237824576442,0.08168237824576442,Increases model score
+monthly_mean_absolute_change,0.5015766,0.07723943343746904,0.07723943343746904,Increases model score
+longest_missing_gap,134.0,0.07333212875268728,0.07333212875268728,Increases model score
+iqr_outlier_count,0.0,-0.06819328022038505,0.06819328022038505,Decreases model score
+quartile_1,0.0,-0.06525992395186792,0.06525992395186792,Decreases model score
+iqr_outlier_percentage,0.0,0.06460197086272236,0.06460197086272236,Increases model score
+mean_daily_change,-0.006350436,-0.05718361293023894,0.05718361293023894,Decreases model score
+weekend_weekday_ratio,1.0482881,0.05248075322073018,0.05248075322073018,Increases model score
+first_last_90_difference,-4.9466667,-0.045906421820245215,0.045906421820245215,Decreases model score
+seasonal_range,0.09299196,-0.045313478426598046,0.045313478426598046,Decreases model score
+winter_std,2.262493,0.04475487446001133,0.04475487446001133,Increases model score
+month_07_mean,3.780215,0.0440475668081844,0.0440475668081844,Increases model score
+autocorrelation_lag_1,0.88255656,0.04290566414064487,0.04290566414064487,Increases model score
+observed_std,2.767851,0.04024139961312966,0.04024139961312966,Increases model score
+std_daily_change,1.2485617,0.040226730053968346,0.040226730053968346,Increases model score
+month_03_mean,3.2619662,0.03777264575573003,0.03777264575573003,Increases model score
+mean_absolute_daily_change,0.702091,0.03686181244402862,0.03686181244402862,Increases model score
+percentile_5,0.0,-0.03675270384480041,0.03675270384480041,Decreases model score
+month_02_mean,3.162084,-0.036713932909469844,0.036713932909469844,Decreases model score
+available_count,879.0,0.036443265207395784,0.036443265207395784,Increases model score
+std_consumption,2.5769994,0.0359701090679462,0.0359701090679462,Increases model score
+autumn_std,2.2793038,0.0349877785133561,0.0349877785133561,Increases model score
+variance_consumption,6.640926,-0.03323557318494428,0.03323557318494428,Decreases model score
+first_last_30_difference,-4.876,-0.030456539914763638,0.030456539914763638,Decreases model score
+month_11_mean,4.666333,0.028855558186645612,0.028855558186645612,Increases model score
+summer_winter_ratio,1.0262551,0.028464915122480262,0.028464915122480262,Increases model score
+weekend_weekday_difference,0.17078324,0.028077091089992925,0.028077091089992925,Increases model score
+rolling_90_maximum_std,2.136905,0.0268235992116885,0.0268235992116885,Increases model score
+observed_total,3032.02,-0.02122301701542343,0.02122301701542343,Decreases model score
+month_05_mean,3.9144087,0.019888333536688486,0.019888333536688486,Increases model score
+summer_std,2.816182,-0.01715401284277167,0.01715401284277167,Decreases model score
+autocorrelation_lag_30,0.7924083,-0.015174262054768342,0.015174262054768342,Decreases model score
+monthly_cv,0.67285323,0.015072188403229481,0.015072188403229481,Increases model score
+observed_mean,3.449397,0.01388064701578315,0.01388064701578315,Increases model score
+month_01_mean,3.157742,0.013478318117121066,0.013478318117121066,Increases model score
+winter_mean,3.5418632,0.013114203598643185,0.013114203598643185,Increases model score
+median_consumption,4.25,0.012414151196315993,0.012414151196315993,Increases model score
+coefficient_of_variation,0.71873134,-0.011876117872866371,0.011876117872866371,Decreases model score
+zero_percentage,34.584755,0.011862100300658105,0.011862100300658105,Increases model score
+observed_fraction,0.8500967,0.01177503384886046,0.01177503384886046,Increases model score
+imputation_mean_difference,0.13608652,-0.011737947432606272,0.011737947432606272,Decreases model score
+skewness,-0.22606316,-0.011090953825750559,0.011090953825750559,Decreases model score
+percentile_range_90_10,6.4639997,-0.010567640233743068,0.010567640233743068,Decreases model score
+percentile_10,0.0,0.01049693511315189,0.01049693511315189,Increases model score
+rolling_7_mean_max,7.5885715,0.010480418616356766,0.010480418616356766,Increases model score
+saturday_mean,3.7033927,0.009425169116339388,0.009425169116339388,Increases model score
+maximum_absolute_daily_change,6.3,-0.009415794937080366,0.009415794937080366,Decreases model score
+rolling_90_mean,3.6964362,0.009225590784219546,0.009225590784219546,Increases model score
+monthly_std,2.4119737,-0.008954426111619975,0.008954426111619975,Decreases model score
+seasonal_variation,0.042756993,0.008605339411373873,0.008605339411373873,Increases model score
+peak_to_average_ratio,3.1627533,-0.007884531613365364,0.007884531613365364,Decreases model score
+month_08_mean,3.0717204,-0.007308181176898265,0.007308181176898265,Decreases model score
+wednesday_mean,3.5803244,0.007068606558036319,0.007068606558036319,Increases model score
+consumption_range,11.34,0.007059087287274243,0.007059087287274243,Increases model score
+weekend_std,2.7308807,-0.007025592766459527,0.007025592766459527,Decreases model score
+rolling_7_mean_range,7.5885715,-0.006164113902568446,0.006164113902568446,Decreases model score
+month_10_mean,3.121129,-0.006129321465225444,0.006129321465225444,Decreases model score
+month_06_mean,4.0665555,-0.00582328649720328,0.00582328649720328,Decreases model score
+quartile_3,5.34,-0.0055475023172119305,0.0055475023172119305,Decreases model score
+first_90_days_mean,4.9466667,0.005496114684673749,0.005496114684673749,Increases model score
+rolling_7_maximum_std,2.7398443,-0.0049655751512327675,0.0049655751512327675,Decreases model score
+first_30_days_mean,4.876,0.0047640831025378355,0.0047640831025378355,Increases model score
+month_12_mean,4.6387095,0.004471699960313235,0.004471699960313235,Increases model score
+rolling_90_mean_std,2.2529893,-0.004211647707392223,0.004211647707392223,Decreases model score
+monthly_max,6.375,-0.0038639689842053953,0.0038639689842053953,Decreases model score
+tuesday_mean,3.4580836,0.0033612464117909386,0.0033612464117909386,Increases model score
+monthly_range,6.375,0.0032214162201856865,0.0032214162201856865,Increases model score
+month_04_mean,3.4938333,0.0032197261561914673,0.0032197261561914673,Increases model score
+rolling_30_mean_max,6.9003334,-0.0030402456615559906,0.0030402456615559906,Decreases model score
+percentile_90,6.4639997,0.0029011473872192586,0.0029011473872192586,Increases model score
+rolling_90_mean_max,6.0833335,0.002818205255232734,0.002818205255232734,Increases model score
+autumn_mean,3.6044421,0.0025218268802858442,0.0025218268802858442,Increases model score
+mean_consumption,3.5854836,-0.0023598797700182007,0.0023598797700182007,Decreases model score
+rolling_90_mean_range,6.0833335,0.0021054733129477108,0.0021054733129477108,Increases model score
+max_consumption,11.34,-0.0019839041833898765,0.0019839041833898765,Decreases model score
+weekday_mean,3.5367591,-0.0017877642963294727,0.0017877642963294727,Decreases model score
+weekday_std,2.5132065,0.0017695990540063152,0.0017695990540063152,Increases model score
+rolling_7_mean_std,2.4154649,0.0016831583283695988,0.0016831583283695988,Increases model score
+thursday_mean,3.5791738,-0.0016483765580958224,0.0016483765580958224,Decreases model score
+summer_mean,3.634855,-0.0016111963032114068,0.0016111963032114068,Decreases model score
+mean_absolute_deviation,2.1722922,0.0016063674704155156,0.0016063674704155156,Increases model score
+percentile_95,6.98,-0.001464100092336301,0.001464100092336301,Decreases model score
+month_09_mean,3.3935955,-0.001383232420490775,0.001383232420490775,Decreases model score
+rolling_7_average_std,0.6733909,0.001216021093682886,0.001216021093682886,Increases model score
+monthly_max_absolute_change,4.25,-0.0010876907598296604,0.0010876907598296604,Decreases model score
+rolling_30_average_std,0.82597953,-0.0010318949555350812,0.0010318949555350812,Decreases model score
+weekend_mean,3.7075424,0.0008836483735462522,0.0008836483735462522,Increases model score
+rolling_30_mean_range,6.9003334,-0.0007349825792980447,0.0007349825792980447,Decreases model score
+rms_consumption,4.41477,-0.0005783414414616142,0.0005783414414616142,Decreases model score
+rolling_30_mean_std,2.3416255,0.0005740882275200896,0.0005740882275200896,Increases model score
+iqr,5.34,-0.0004998268937100709,0.0004998268937100709,Decreases model score
+sunday_mean,3.7117202,-0.00044913157133465403,0.00044913157133465403,Decreases model score
+monday_mean,3.5994499,-0.0004397427707673432,0.0004397427707673432,Decreases model score
+observed_median,4.25,-0.00036078133687250934,0.00036078133687250934,Decreases model score
+rolling_90_average_std,0.9894922,0.00022847124000014324,0.00022847124000014324,Increases model score
+friday_mean,3.4662325,-0.00010445496637810991,0.00010445496637810991,Decreases model score
+rolling_30_mean,3.6190755,-5.650564516854833e-05,5.650564516854833e-05,Decreases model score
+spring_mean,3.5574198,-5.397708479828391e-05,5.397708479828391e-05,Decreases model score
+total_consumption,3707.39,0.0,0.0,No contribution
+monthly_mean,3.584695,0.0,0.0,No contribution
+missing_percentage,14.990329,0.0,0.0,No contribution
+rolling_7_mean,3.5890384,0.0,0.0,No contribution
+observed_min,0.0,0.0,0.0,No contribution
+insufficient_data,0.0,0.0,0.0,No contribution
+all_missing,0.0,0.0,0.0,No contribution
+missingindicator_coefficient_of_variation,0.0,0.0,0.0,No contribution
+missingindicator_peak_to_average_ratio,0.0,0.0,0.0,No contribution
+missingindicator_autocorrelation_lag_1,0.0,0.0,0.0,No contribution
+missingindicator_autocorrelation_lag_7,0.0,0.0,0.0,No contribution
+missingindicator_autocorrelation_lag_30,0.0,0.0,0.0,No contribution
+missingindicator_weekend_weekday_ratio,0.0,0.0,0.0,No contribution
+missingindicator_monthly_cv,0.0,0.0,0.0,No contribution
+missingindicator_summer_winter_ratio,0.0,0.0,0.0,No contribution
+missingindicator_maximum_absolute_zscore,0.0,0.0,0.0,No contribution
+missingindicator_observed_mean,0.0,0.0,0.0,No contribution
+missingindicator_observed_median,0.0,0.0,0.0,No contribution
+missingindicator_observed_std,0.0,0.0,0.0,No contribution
+missingindicator_observed_min,0.0,0.0,0.0,No contribution
+missingindicator_observed_max,0.0,0.0,0.0,No contribution
+missingindicator_observed_total,0.0,0.0,0.0,No contribution
+missingindicator_observed_cv,0.0,0.0,0.0,No contribution
+missingindicator_imputation_mean_difference,0.0,0.0,0.0,No contribution

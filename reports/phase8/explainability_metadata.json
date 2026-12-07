@@ -1,0 +1,113 @@
+{
+    "project": "GridGuard AI",
+    "phase": 8,
+    "phase_name": "Explainable AI",
+    "created_at": "2026-12-07T10:31:58.697671+00:00",
+    "model": "LightGBM",
+    "model_run_id": "f1c0a0465ba049febd4f",
+    "explainability_method": "SHAP TreeExplainer",
+    "shap_version": "0.54.1",
+    "model_output": "raw",
+    "output_unit": "log-odds",
+    "feature_perturbation": "tree_path_dependent",
+    "calibration_method": "sigmoid",
+    "frozen_threshold": 0.11745158337609676,
+    "dataset": {
+        "type": "Held-out test dataset",
+        "consumers": 8475,
+        "engineered_features": 123,
+        "processed_features": 140,
+        "total_shap_contributions": 1186500
+    },
+    "verification": {
+        "prediction_consistency": true,
+        "maximum_raw_probability_difference": 1.1102230246251565e-16,
+        "maximum_calibrated_probability_difference": 1.1102230246251565e-16,
+        "maximum_additivity_error": 1.3322676295501878e-14,
+        "mean_additivity_error": 2.7387362008081153e-15,
+        "invalid_shap_values": 0
+    },
+    "classification_distribution": {
+        "TP": 438,
+        "TN": 6574,
+        "FP": 1178,
+        "FN": 285
+    },
+    "top_10_global_features": [
+        {
+            "Feature": "longest_missing_gap",
+            "Mean_Absolute_SHAP": 0.6374167693122332,
+            "Mean_SHAP": -0.12376027383792218,
+            "Importance_Percent": 9.710976715566177
+        },
+        {
+            "Feature": "zero_count",
+            "Mean_Absolute_SHAP": 0.43988810781820853,
+            "Mean_SHAP": 0.033528989743047466,
+            "Importance_Percent": 6.701648557326564
+        },
+        {
+            "Feature": "min_consumption",
+            "Mean_Absolute_SHAP": 0.41669870532277087,
+            "Mean_SHAP": -0.10254947889961546,
+            "Importance_Percent": 6.3483604756150225
+        },
+        {
+            "Feature": "spring_std",
+            "Mean_Absolute_SHAP": 0.3693247309170892,
+            "Mean_SHAP": -0.06035157700908994,
+            "Importance_Percent": 5.626623011955586
+        },
+        {
+            "Feature": "longest_observed_zero_run",
+            "Mean_Absolute_SHAP": 0.33905829605047094,
+            "Mean_SHAP": -0.09659471819871988,
+            "Importance_Percent": 5.165517094440954
+        },
+        {
+            "Feature": "missing_count",
+            "Mean_Absolute_SHAP": 0.2317577507506175,
+            "Mean_SHAP": -0.1692824206735284,
+            "Importance_Percent": 3.5308046941087015
+        },
+        {
+            "Feature": "available_count",
+            "Mean_Absolute_SHAP": 0.21849368405541497,
+            "Mean_SHAP": 0.15019246310129553,
+            "Importance_Percent": 3.328728048133714
+        },
+        {
+            "Feature": "rolling_7_mean_min",
+            "Mean_Absolute_SHAP": 0.176809442946364,
+            "Mean_SHAP": 0.0496026881101918,
+            "Importance_Percent": 2.6936730663628228
+        },
+        {
+            "Feature": "autumn_std",
+            "Mean_Absolute_SHAP": 0.17109761213240332,
+            "Mean_SHAP": -0.008991350440194478,
+            "Importance_Percent": 2.6066539311469823
+        },
+        {
+            "Feature": "observed_cv",
+            "Mean_Absolute_SHAP": 0.1434589493529079,
+            "Mean_SHAP": -0.009498092402794233,
+            "Importance_Percent": 2.1855818420165614
+        }
+    ],
+    "local_explanation_method": "Median calibrated probability within each category",
+    "local_explanation_count": 4,
+    "group_analysis_records": 560,
+    "error_analysis_features": 140,
+    "model_retrained": false,
+    "threshold_modified": false,
+    "limitations": [
+        "SHAP explains model behavior, not causality.",
+        "Missing readings may reflect technical faults.",
+        "Raw SHAP contributions do not directly explain calibrated probabilities.",
+        "Individual examples are illustrative.",
+        "External validation is required before operational use.",
+        "Predictions require human verification."
+    ],
+    "analysis_artifact_count": 19
+}
