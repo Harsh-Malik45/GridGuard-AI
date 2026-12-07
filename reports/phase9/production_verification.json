@@ -1,0 +1,14 @@
+{
+    "total_consumers": 8475,
+    "eligible_consumers": 8472,
+    "flagged_consumers": 1613,
+    "not_flagged_consumers": 6859,
+    "insufficient_data_consumers": 3,
+    "phase7_probability_consistency": true,
+    "phase7_classification_consistency": true,
+    "maximum_probability_difference": 1.1102230246251565e-16,
+    "mean_probability_difference": 4.403980082328018e-17,
+    "shap_additivity_verified": true,
+    "processed_features": 140,
+    "full_inference_seconds": 28.502003699948546
+}

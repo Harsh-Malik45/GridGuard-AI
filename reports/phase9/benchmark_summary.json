@@ -1,0 +1,53 @@
+{
+    "single_prediction": {
+        "iterations": 10,
+        "mean_seconds": 1.3134077399969102,
+        "median_seconds": 1.1621811999939382,
+        "minimum_seconds": 0.7311870999983512,
+        "maximum_seconds": 2.9518643000046723,
+        "p95_seconds": 2.5595320250082287
+    },
+    "shap_explanation": {
+        "iterations": 10,
+        "mean_seconds": 1.7345135400013532,
+        "median_seconds": 1.6061544000112917,
+        "minimum_seconds": 0.9728393999976106,
+        "maximum_seconds": 2.9311396999983117,
+        "p95_seconds": 2.6055737450049485
+    },
+    "bulk_prediction": [
+        {
+            "Consumers": 10,
+            "Execution_Time_Seconds": 1.3758472999907099,
+            "Consumers_Per_Second": 7.268248445934024,
+            "Seconds_Per_Consumer": 0.13758472999907098
+        },
+        {
+            "Consumers": 100,
+            "Execution_Time_Seconds": 1.7597593000391498,
+            "Consumers_Per_Second": 56.825953411796306,
+            "Seconds_Per_Consumer": 0.017597593000391498
+        },
+        {
+            "Consumers": 500,
+            "Execution_Time_Seconds": 2.3367813999648206,
+            "Consumers_Per_Second": 213.96952235563296,
+            "Seconds_Per_Consumer": 0.004673562799929641
+        },
+        {
+            "Consumers": 1000,
+            "Execution_Time_Seconds": 3.339891900017392,
+            "Consumers_Per_Second": 299.41088811730486,
+            "Seconds_Per_Consumer": 0.003339891900017392
+        },
+        {
+            "Consumers": 8472,
+            "Execution_Time_Seconds": 37.691350499982946,
+            "Consumers_Per_Second": 224.77305502767362,
+            "Seconds_Per_Consumer": 0.0044489318342756075
+        }
+    ],
+    "peak_throughput": 299.41088811730486,
+    "recommended_initial_batch_size": 1000,
+    "benchmark_environment": "Local cached inference"
+}
