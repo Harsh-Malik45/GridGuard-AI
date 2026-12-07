@@ -1,0 +1,2121 @@
+
+/* ==================================================
+   GRIDGUARD AI
+   GLOBAL DASHBOARD STYLESHEET
+   Version 1.0.0
+================================================== */
+
+
+/* ==================================================
+   1. GLOBAL COLOR VARIABLES
+================================================== */
+
+:root {
+    --primary: #38BDF8;
+    --primary-hover: #0EA5E9;
+    --secondary: #6366F1;
+
+    --background: #0B1220;
+    --surface: #111C2E;
+    --card: #172338;
+
+    --text-primary: #F1F5F9;
+    --text-secondary: #94A3B8;
+
+    --success: #34D399;
+    --warning: #F59E0B;
+    --danger: #EF4444;
+
+    --border: #26364C;
+    --border-hover: #475569;
+
+    --radius-sm: 6px;
+    --radius-md: 10px;
+    --radius-lg: 12px;
+}
+
+
+/* ==================================================
+   2. MAIN APPLICATION
+================================================== */
+
+.stApp {
+    background-color: var(--background);
+    color: var(--text-primary);
+}
+
+[data-testid="stAppViewContainer"] {
+    background-color: var(--background);
+}
+
+[data-testid="stHeader"] {
+    background-color: var(--background);
+}
+
+[data-testid="stMainBlockContainer"],
+.main .block-container {
+    max-width: 1600px;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
+}
+
+
+/* ==================================================
+   3. TYPOGRAPHY
+================================================== */
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--text-primary);
+    font-weight: 650;
+    letter-spacing: -0.4px;
+}
+
+h1 {
+    font-size: 30px !important;
+    line-height: 1.3;
+}
+
+h2 {
+    font-size: 24px !important;
+    line-height: 1.4;
+}
+
+h3 {
+    font-size: 19px !important;
+    line-height: 1.4;
+}
+
+p {
+    line-height: 1.6;
+}
+
+[data-testid="stCaptionContainer"] {
+    color: var(--text-secondary);
+    font-size: 13px;
+}
+
+a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--primary-hover);
+}
+
+hr {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 16px 0;
+}
+
+
+/* ==================================================
+   4. SIDEBAR
+================================================== */
+
+[data-testid="stSidebar"] {
+    background-color: var(--surface);
+    border-right: 1px solid var(--border);
+}
+
+[data-testid="stSidebarContent"] {
+    padding-top: 12px;
+}
+
+[data-testid="stSidebar"] h1 {
+    font-size: 24px !important;
+}
+
+[data-testid="stSidebar"] h2 {
+    font-size: 19px !important;
+}
+
+[data-testid="stSidebar"] h3 {
+    font-size: 16px !important;
+}
+
+[data-testid="stSidebar"] hr {
+    margin: 14px 0;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] {
+    gap: 5px;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label {
+    padding: 9px 12px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+    cursor: pointer;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label:hover {
+    background-color: var(--card);
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label:has(
+    input:checked
+) {
+    background-color: rgba(56, 189, 248, 0.10);
+    border-color: rgba(56, 189, 248, 0.25);
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label p {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+
+/* ==================================================
+   5. METRIC CARDS
+================================================== */
+
+[data-testid="stMetric"] {
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 14px 16px;
+    min-height: 90px;
+    transition: border-color 0.2s ease;
+}
+
+[data-testid="stMetric"]:hover {
+    border-color: var(--border-hover);
+}
+
+[data-testid="stMetricLabel"] {
+    color: var(--text-secondary);
+}
+
+[data-testid="stMetricLabel"] p {
+    font-size: 13px !important;
+    font-weight: 500;
+}
+
+[data-testid="stMetricValue"] {
+    color: var(--text-primary);
+    font-size: 26px !important;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+[data-testid="stMetricDelta"] {
+    font-size: 12px;
+}
+
+
+/* ==================================================
+   6. CONTAINERS AND CARDS
+================================================== */
+
+[data-testid="stVerticalBlockBorderWrapper"] {
+    border-radius: var(--radius-lg);
+}
+
+[data-testid="stVerticalBlockBorderWrapper"][style*="border"] {
+    border-color: var(--border);
+}
+
+.dashboard-card {
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 16px;
+    margin-bottom: 10px;
+}
+
+.dashboard-card:hover {
+    border-color: var(--border-hover);
+}
+
+.card-title {
+    font-size: 16px;
+    font-weight: 650;
+    color: var(--text-primary);
+    margin-bottom: 6px;
+}
+
+.card-description {
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--text-secondary);
+}
+
+.feature-card {
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 16px;
+    margin-bottom: 10px;
+}
+
+.feature-card:hover {
+    border-color: var(--primary);
+}
+
+.feature-icon {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.feature-title {
+    font-size: 16px;
+    font-weight: 650;
+    color: var(--text-primary);
+    margin-bottom: 6px;
+}
+
+.feature-description {
+    font-size: 13px;
+    color: var(--text-secondary);
+    line-height: 1.5;
+}
+
+
+/* ==================================================
+   7. BUTTONS
+================================================== */
+
+.stButton > button,
+.stDownloadButton > button,
+.stFormSubmitButton > button {
+    min-height: 38px;
+    padding: 8px 16px;
+    border-radius: var(--radius-sm);
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.stButton > button,
+.stFormSubmitButton > button {
+    background-color: var(--card);
+    color: var(--text-primary);
+    border: 1px solid var(--border);
+}
+
+.stButton > button:hover,
+.stFormSubmitButton > button:hover {
+    color: var(--primary);
+    border-color: var(--primary);
+    background-color: var(--surface);
+}
+
+.stButton > button[kind="primary"],
+.stFormSubmitButton > button[kind="primary"],
+[data-testid="stBaseButton-primary"] {
+    background-color: var(--primary);
+    color: #071521;
+    border: 1px solid var(--primary);
+}
+
+.stButton > button[kind="primary"]:hover,
+.stFormSubmitButton > button[kind="primary"]:hover,
+[data-testid="stBaseButton-primary"]:hover {
+    background-color: var(--primary-hover);
+    border-color: var(--primary-hover);
+    color: #071521;
+}
+
+.stDownloadButton > button {
+    background-color: var(--surface);
+    color: var(--text-primary);
+    border: 1px solid var(--border);
+}
+
+.stDownloadButton > button:hover {
+    background-color: var(--card);
+    color: var(--primary);
+    border-color: var(--primary);
+}
+
+.stButton > button:disabled,
+.stDownloadButton > button:disabled,
+.stFormSubmitButton > button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+button:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+}
+
+
+/* ==================================================
+   8. TEXT INPUTS AND FORM CONTROLS
+================================================== */
+
+.stTextInput input,
+.stNumberInput input,
+.stTextArea textarea {
+    color: var(--text-primary);
+    font-size: 14px;
+}
+
+[data-baseweb="input"],
+[data-baseweb="textarea"],
+[data-baseweb="base-input"] {
+    background-color: var(--surface);
+    border-radius: var(--radius-sm);
+}
+
+[data-baseweb="input"]:focus-within,
+[data-baseweb="textarea"]:focus-within {
+    border-color: var(--primary);
+}
+
+[data-baseweb="select"] > div {
+    background-color: var(--surface);
+    border-color: var(--border);
+    border-radius: var(--radius-sm);
+}
+
+[data-baseweb="select"] > div:hover {
+    border-color: var(--primary);
+}
+
+[data-baseweb="popover"] {
+    color: var(--text-primary);
+}
+
+[data-baseweb="menu"] {
+    background-color: var(--card);
+}
+
+[data-testid="stWidgetLabel"] p {
+    font-size: 13px;
+    font-weight: 550;
+    color: var(--text-primary);
+}
+
+.stCheckbox label,
+.stRadio label {
+    font-size: 14px;
+}
+
+
+/* ==================================================
+   9. FILE UPLOADER
+================================================== */
+
+[data-testid="stFileUploader"] {
+    width: 100%;
+}
+
+[data-testid="stFileUploaderDropzone"] {
+    background-color: var(--surface);
+    border: 1px dashed var(--border-hover);
+    border-radius: var(--radius-lg);
+    padding: 20px;
+    transition: all 0.2s ease;
+}
+
+[data-testid="stFileUploaderDropzone"]:hover {
+    border-color: var(--primary);
+    background-color: rgba(56, 189, 248, 0.04);
+}
+
+[data-testid="stFileUploaderDropzone"] button {
+    background-color: var(--card);
+    color: var(--text-primary);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    font-weight: 550;
+}
+
+[data-testid="stFileUploaderDropzone"] button:hover {
+    color: var(--primary);
+    border-color: var(--primary);
+}
+
+[data-testid="stFileUploaderFile"] {
+    background-color: var(--surface);
+    border-radius: var(--radius-sm);
+    padding: 8px;
+}
+
+
+/* ==================================================
+   10. DATAFRAMES AND TABLES
+================================================== */
+
+[data-testid="stDataFrame"] {
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+}
+
+[data-testid="stTable"] {
+    border-radius: var(--radius-md);
+    overflow-x: auto;
+}
+
+.stMarkdown table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.stMarkdown table th {
+    background-color: var(--card);
+    color: var(--text-primary);
+    padding: 10px 12px;
+    border: 1px solid var(--border);
+    font-weight: 600;
+    text-align: left;
+}
+
+.stMarkdown table td {
+    padding: 9px 12px;
+    border: 1px solid var(--border);
+    color: var(--text-secondary);
+}
+
+.stMarkdown table tr:hover {
+    background-color: rgba(56, 189, 248, 0.03);
+}
+
+
+/* ==================================================
+   11. TABS
+================================================== */
+
+.stTabs [data-baseweb="tab-list"] {
+    gap: 8px;
+    border-bottom: 1px solid var(--border);
+    overflow-x: auto;
+}
+
+.stTabs [data-baseweb="tab"] {
+    background-color: transparent;
+    border-radius: 6px 6px 0 0;
+    padding: 10px 14px;
+    min-height: 42px;
+    color: var(--text-secondary);
+    font-weight: 500;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.stTabs [data-baseweb="tab"]:hover {
+    background-color: var(--surface);
+    color: var(--primary);
+}
+
+.stTabs [aria-selected="true"] {
+    color: var(--primary) !important;
+    background-color: rgba(56, 189, 248, 0.06);
+}
+
+.stTabs [data-baseweb="tab-highlight"] {
+    background-color: var(--primary);
+}
+
+.stTabs [data-baseweb="tab-border"] {
+    background-color: var(--border);
+}
+
+.stTabs [data-baseweb="tab-panel"] {
+    padding-top: 14px;
+}
+
+
+/* ==================================================
+   12. EXPANDERS
+================================================== */
+
+[data-testid="stExpander"] {
+    border-radius: var(--radius-md);
+}
+
+[data-testid="stExpander"] details {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+}
+
+[data-testid="stExpander"] summary {
+    padding: 10px 14px;
+    font-size: 14px;
+    font-weight: 550;
+}
+
+[data-testid="stExpander"] summary:hover {
+    color: var(--primary);
+}
+
+
+/* ==================================================
+   13. ALERTS AND NOTIFICATIONS
+================================================== */
+
+[data-testid="stAlert"] {
+    border-radius: var(--radius-md);
+    font-size: 13px;
+}
+
+[data-testid="stAlert"] p {
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+[data-testid="stAlertContainer"] {
+    border-radius: var(--radius-md);
+}
+
+
+/* ==================================================
+   14. STATUS INDICATORS
+================================================== */
+
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.status-online,
+.status-healthy,
+.status-success {
+    color: var(--success);
+    background-color: rgba(52, 211, 153, 0.10);
+    border: 1px solid rgba(52, 211, 153, 0.25);
+}
+
+.status-offline,
+.status-unhealthy,
+.status-error {
+    color: var(--danger);
+    background-color: rgba(239, 68, 68, 0.10);
+    border: 1px solid rgba(239, 68, 68, 0.25);
+}
+
+.status-warning,
+.status-flagged {
+    color: var(--warning);
+    background-color: rgba(245, 158, 11, 0.10);
+    border: 1px solid rgba(245, 158, 11, 0.25);
+}
+
+.status-normal {
+    color: var(--success);
+    background-color: rgba(52, 211, 153, 0.10);
+    border: 1px solid rgba(52, 211, 153, 0.25);
+}
+
+.status-insufficient {
+    color: var(--text-secondary);
+    background-color: rgba(148, 163, 184, 0.10);
+    border: 1px solid rgba(148, 163, 184, 0.25);
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    display: inline-block;
+    background-color: currentColor;
+}
+
+
+/* ==================================================
+   15. PREDICTION RESULT CARDS
+================================================== */
+
+.prediction-card {
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 18px;
+    margin: 10px 0;
+}
+
+.prediction-flagged {
+    border-left: 4px solid var(--warning);
+}
+
+.prediction-normal {
+    border-left: 4px solid var(--success);
+}
+
+.prediction-insufficient {
+    border-left: 4px solid var(--text-secondary);
+}
+
+.prediction-title {
+    font-size: 18px;
+    font-weight: 650;
+    color: var(--text-primary);
+    margin-bottom: 8px;
+}
+
+.prediction-probability {
+    font-size: 30px;
+    font-weight: 750;
+    color: var(--primary);
+}
+
+.prediction-description {
+    font-size: 13px;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+
+/* ==================================================
+   16. PLOTLY CHARTS
+================================================== */
+
+[data-testid="stPlotlyChart"] {
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    padding: 4px;
+}
+
+
+/* ==================================================
+   17. PROGRESS BARS
+================================================== */
+
+.stProgress [role="progressbar"] {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.stProgress [data-testid="stProgressBar"] {
+    border-radius: 10px;
+}
+
+
+/* ==================================================
+   18. JSON AND CODE BLOCKS
+================================================== */
+
+[data-testid="stCode"] {
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+}
+
+.stMarkdown pre {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 12px;
+}
+
+.stMarkdown code {
+    font-size: 13px;
+}
+
+[data-testid="stJson"] {
+    background-color: var(--surface);
+    border-radius: var(--radius-md);
+    padding: 10px;
+}
+
+
+/* ==================================================
+   19. PAGE HEADERS
+================================================== */
+
+.page-header {
+    margin-bottom: 12px;
+}
+
+.page-title {
+    color: var(--text-primary);
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 5px;
+}
+
+.page-description {
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 8px;
+}
+
+.section-title {
+    font-size: 19px;
+    font-weight: 650;
+    color: var(--text-primary);
+    margin-bottom: 8px;
+}
+
+
+/* ==================================================
+   20. OVERVIEW DASHBOARD HERO
+================================================== */
+
+.hero-container,
+.hero-card,
+.dashboard-hero {
+    background: linear-gradient(
+        120deg,
+        var(--surface),
+        var(--card)
+    );
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 20px;
+    margin-bottom: 12px;
+}
+
+.hero-title {
+    font-size: 28px;
+    font-weight: 750;
+    color: var(--primary);
+    line-height: 1.3;
+    margin-bottom: 6px;
+}
+
+.hero-subtitle {
+    color: var(--text-primary);
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+.hero-description {
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+
+/* ==================================================
+   21. ABOUT PAGE - COMPACT HERO
+================================================== */
+
+.about-hero {
+    background: linear-gradient(
+        120deg,
+        #111C2E,
+        #172338
+    );
+    border: 1px solid #26364C;
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin: 0;
+    text-align: left;
+}
+
+.about-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.about-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 48px;
+    height: 48px;
+
+    flex-shrink: 0;
+
+    background-color: #26364C;
+    border-radius: 10px;
+
+    font-size: 26px;
+    line-height: 1;
+    margin: 0;
+}
+
+.about-heading {
+    flex: 1;
+    min-width: 0;
+}
+
+.about-title {
+    font-size: 26px;
+    font-weight: 750;
+    line-height: 1.2;
+    color: #38BDF8;
+    margin: 0 0 4px 0;
+}
+
+.about-tagline {
+    font-size: 14px;
+    font-weight: 450;
+    line-height: 1.4;
+    color: #F1F5F9;
+    margin: 0;
+}
+
+.about-description {
+    color: #94A3B8;
+    font-size: 13px;
+    line-height: 1.5;
+    margin: 10px 0 0 0;
+}
+
+.about-version {
+    display: inline-flex;
+    align-items: center;
+
+    padding: 5px 10px;
+
+    border: 1px solid #334155;
+    border-radius: 6px;
+
+    background-color: #1E293B;
+    color: #38BDF8;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    white-space: nowrap;
+    margin: 0;
+}
+
+
+/* ==================================================
+   22. ABOUT PAGE - TECHNOLOGY CARDS
+================================================== */
+
+.tech-card {
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+
+    padding: 14px 16px;
+    margin-bottom: 6px;
+
+    min-height: 90px;
+
+    transition: border-color 0.2s ease;
+}
+
+.tech-card:hover {
+    border-color: var(--primary);
+}
+
+.tech-name {
+    color: var(--primary);
+    font-size: 16px;
+    font-weight: 650;
+    line-height: 1.4;
+    margin-bottom: 5px;
+}
+
+.tech-description {
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+
+/* ==================================================
+   23. ABOUT PAGE - ARCHITECTURE DIAGRAM
+================================================== */
+
+.architecture-container {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 6px;
+}
+
+.architecture-node {
+    background-color: var(--card);
+
+    border: 1px solid #334155;
+    border-left: 3px solid var(--primary);
+    border-radius: 8px;
+
+    padding: 11px 14px;
+
+    text-align: center;
+    transition: border-color 0.2s ease;
+}
+
+.architecture-node:hover {
+    border-color: var(--primary);
+}
+
+.architecture-title {
+    color: var(--text-primary);
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.architecture-description {
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.5;
+    margin-top: 4px;
+}
+
+.architecture-arrow {
+    color: var(--primary);
+    font-size: 20px;
+    line-height: 1.2;
+    text-align: center;
+    padding: 3px;
+}
+
+
+/* ==================================================
+   24. SYSTEM HEALTH AND BENCHMARK CARDS
+================================================== */
+
+.health-card {
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 14px;
+}
+
+.health-title {
+    color: var(--text-secondary);
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 6px;
+}
+
+.health-value {
+    color: var(--text-primary);
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.benchmark-card {
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 14px;
+}
+
+.benchmark-label {
+    color: var(--text-secondary);
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+.benchmark-value {
+    color: var(--primary);
+    font-size: 24px;
+    font-weight: 700;
+}
+
+
+/* ==================================================
+   25. RESPONSIBLE AI DISCLAIMER
+================================================== */
+
+.disclaimer-box {
+    background-color: rgba(245, 158, 11, 0.06);
+    border: 1px solid rgba(245, 158, 11, 0.20);
+    border-left: 3px solid var(--warning);
+    border-radius: var(--radius-sm);
+
+    padding: 12px 14px;
+    margin: 10px 0;
+
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.disclaimer-title {
+    color: var(--warning);
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+
+/* ==================================================
+   26. FOOTER
+================================================== */
+
+.footer,
+.app-footer,
+.dashboard-footer {
+    margin-top: 20px;
+    padding: 14px 0;
+
+    border-top: 1px solid var(--border);
+
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.footer a,
+.app-footer a,
+.dashboard-footer a {
+    color: var(--primary);
+}
+
+
+/* ==================================================
+   27. SCROLLBAR
+================================================== */
+
+::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+}
+
+::-webkit-scrollbar-track {
+    background-color: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: #334155;
+    border-radius: 8px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background-color: #475569;
+}
+
+
+/* ==================================================
+   28. TEXT SELECTION
+================================================== */
+
+::selection {
+    background-color: rgba(56, 189, 248, 0.25);
+    color: var(--text-primary);
+}
+
+
+/* ==================================================
+   29. RESPONSIVE DESIGN - TABLET
+================================================== */
+
+@media (max-width: 1024px) {
+
+    [data-testid="stMainBlockContainer"],
+    .main .block-container {
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+        padding-top: 1.5rem;
+    }
+
+    [data-testid="stMetric"] {
+        padding: 12px 14px;
+        min-height: 80px;
+    }
+
+    [data-testid="stMetricValue"] {
+        font-size: 23px !important;
+    }
+
+    .about-title {
+        font-size: 24px;
+    }
+
+    .hero-title {
+        font-size: 25px;
+    }
+
+    .tech-card {
+        min-height: 100px;
+    }
+}
+
+
+/* ==================================================
+   30. RESPONSIVE DESIGN - MOBILE
+================================================== */
+
+@media (max-width: 600px) {
+
+    [data-testid="stMainBlockContainer"],
+    .main .block-container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+        padding-top: 1.2rem;
+        padding-bottom: 1.2rem;
+    }
+
+    h1 {
+        font-size: 24px !important;
+    }
+
+    h2 {
+        font-size: 21px !important;
+    }
+
+    h3 {
+        font-size: 17px !important;
+    }
+
+    [data-testid="stMetric"] {
+        padding: 12px;
+        min-height: 75px;
+    }
+
+    [data-testid="stMetricValue"] {
+        font-size: 22px !important;
+    }
+
+    [data-testid="stMetricLabel"] p {
+        font-size: 12px !important;
+    }
+
+    .about-hero {
+        padding: 12px 14px;
+    }
+
+    .about-header {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .about-logo {
+        width: 40px;
+        height: 40px;
+        font-size: 22px;
+    }
+
+    .about-title {
+        font-size: 22px;
+    }
+
+    .about-tagline {
+        font-size: 12px;
+    }
+
+    .about-description {
+        font-size: 12px;
+    }
+
+    .about-version {
+        font-size: 11px;
+        padding: 4px 8px;
+    }
+
+    .tech-card {
+        min-height: auto;
+        padding: 12px;
+    }
+
+    .architecture-container {
+        padding: 4px;
+    }
+
+    .architecture-node {
+        padding: 10px;
+    }
+
+    .architecture-title {
+        font-size: 14px;
+    }
+
+    .architecture-description {
+        font-size: 11px;
+    }
+
+    .hero-container,
+    .hero-card,
+    .dashboard-hero {
+        padding: 14px;
+    }
+
+    .hero-title {
+        font-size: 23px;
+    }
+
+    .hero-subtitle {
+        font-size: 13px;
+    }
+
+    .stTabs [data-baseweb="tab"] {
+        font-size: 12px;
+        padding: 8px 10px;
+    }
+
+    [data-testid="stFileUploaderDropzone"] {
+        padding: 12px;
+    }
+
+    .dashboard-card,
+    .feature-card,
+    .prediction-card {
+        padding: 12px;
+    }
+
+    .footer,
+    .app-footer,
+    .dashboard-footer {
+        font-size: 11px;
+    }
+}
+
+
+/* ==================================================
+   31. ACCESSIBILITY - REDUCED MOTION
+================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+        animation: none !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+
+/* ==================================================
+   END OF GRIDGUARD AI STYLESHEET
+================================================== */
+
+
+
+/* ==================================================
+   COMPACT SIDEBAR BRANDING AND SYSTEM STATUS
+================================================== */
+
+.sidebar-brand {
+    padding: 4px 0;
+    margin-bottom: 2px;
+}
+
+.sidebar-brand-title {
+    color: #38BDF8;
+    font-size: 23px;
+    font-weight: 750;
+    line-height: 1.3;
+    letter-spacing: -0.5px;
+}
+
+.sidebar-brand-tagline {
+    color: #94A3B8;
+    font-size: 12px;
+    line-height: 1.5;
+    margin-top: 5px;
+}
+
+
+/* Compact system status */
+
+.sidebar-system-status {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+
+    font-size: 12px;
+    font-weight: 500;
+
+    padding: 2px 0;
+    margin: 0;
+
+    background: transparent;
+    border: none;
+}
+
+.sidebar-status-online {
+    color: #34D399;
+}
+
+.sidebar-status-offline {
+    color: #EF4444;
+}
+
+.sidebar-status-dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background-color: currentColor;
+    flex-shrink: 0;
+}
+
+
+/* Compact sidebar navigation */
+
+[data-testid="stSidebar"] [role="radiogroup"] {
+    gap: 3px;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label {
+    padding: 7px 10px;
+    border-radius: 7px;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label p {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+[data-testid="stSidebar"] hr {
+    margin: 8px 0;
+}
+
+
+/* Sidebar footer */
+
+.sidebar-footer {
+    color: #64748B;
+    font-size: 11px;
+    text-align: center;
+    padding: 4px 0;
+}
+
+
+
+/* ==================================================
+   32. HOME PAGE - WELCOME BANNER
+================================================== */
+
+.home-welcome {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    background: linear-gradient(
+        120deg,
+        #111C2E,
+        #172338
+    );
+
+    border: 1px solid var(--border);
+    border-radius: 12px;
+
+    padding: 20px;
+    margin: 0 0 8px 0;
+}
+
+.home-welcome-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 54px;
+    height: 54px;
+
+    flex-shrink: 0;
+
+    background: #26364C;
+    border-radius: 10px;
+
+    font-size: 28px;
+}
+
+.home-welcome-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.home-welcome-title {
+    color: var(--primary);
+    font-size: 21px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 6px;
+}
+
+.home-welcome-description {
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* ==================================================
+   33. HOME PAGE - QUICK ACTIONS
+================================================== */
+
+.home-action-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 42px;
+    height: 42px;
+
+    background: #26364C;
+    border-radius: 9px;
+
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.home-action-title {
+    color: var(--text-primary);
+    font-size: 17px;
+    font-weight: 650;
+    margin-bottom: 6px;
+}
+
+.home-action-description {
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.6;
+    min-height: 64px;
+}
+
+
+/* ==================================================
+   34. HOME PAGE - WORKFLOW
+================================================== */
+
+.home-workflow {
+    display: flex;
+    align-items: stretch;
+    gap: 10px;
+
+    margin: 4px 0 12px 0;
+}
+
+.home-workflow-step {
+    position: relative;
+
+    flex: 1;
+    min-width: 0;
+
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+
+    padding: 14px 10px;
+    text-align: center;
+}
+
+.home-step-number {
+    position: absolute;
+    top: 8px;
+    left: 10px;
+
+    color: var(--primary);
+    font-size: 11px;
+    font-weight: 650;
+}
+
+.home-step-icon {
+    font-size: 25px;
+    margin: 5px 0 8px 0;
+}
+
+.home-step-title {
+    color: var(--text-primary);
+    font-size: 14px;
+    font-weight: 650;
+    margin-bottom: 5px;
+}
+
+.home-step-description {
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.home-workflow-arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: var(--primary);
+    font-size: 21px;
+    font-weight: 500;
+}
+
+
+/* ==================================================
+   35. HOME PAGE - PLATFORM MODULES
+================================================== */
+
+.home-module {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+
+    min-height: 75px;
+}
+
+.home-module-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 40px;
+    height: 40px;
+
+    flex-shrink: 0;
+
+    background: #26364C;
+    border-radius: 8px;
+
+    font-size: 20px;
+}
+
+.home-module-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.home-module-title {
+    color: var(--text-primary);
+    font-size: 16px;
+    font-weight: 650;
+    margin-bottom: 5px;
+}
+
+.home-module-description {
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+
+/* ==================================================
+   36. HOME PAGE - RESPONSIBLE AI
+================================================== */
+
+.home-responsible-heading {
+    color: var(--warning);
+    font-size: 14px;
+    font-weight: 600;
+
+    border-top: 1px solid var(--border);
+
+    padding-top: 12px;
+    margin-top: 6px;
+}
+
+
+/* ==================================================
+   37. HOME PAGE - RESPONSIVE DESIGN
+================================================== */
+
+@media (max-width: 900px) {
+
+    .home-workflow {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .home-workflow-arrow {
+        display: none;
+    }
+
+    .home-action-description {
+        min-height: auto;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .home-welcome {
+        padding: 14px;
+        gap: 12px;
+        align-items: flex-start;
+    }
+
+    .home-welcome-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 22px;
+    }
+
+    .home-welcome-title {
+        font-size: 17px;
+    }
+
+    .home-welcome-description {
+        font-size: 12px;
+    }
+
+    .home-workflow-step {
+        padding: 12px 8px;
+    }
+
+    .home-step-title {
+        font-size: 13px;
+    }
+
+    .home-step-description {
+        font-size: 11px;
+    }
+
+    .home-module {
+        min-height: auto;
+    }
+
+    .home-module-title {
+        font-size: 14px;
+    }
+
+    .home-module-description {
+        font-size: 12px;
+    }
+}
+
+
+
+/* ==================================================
+   38. GLOBAL COMPACT DASHBOARD LAYOUT
+================================================== */
+
+/* Main content spacing */
+
+[data-testid="stMainBlockContainer"],
+.main .block-container {
+    padding-top: 3.5rem !important;
+    padding-bottom: 1.5rem !important;
+    padding-left: 1.5rem !important;
+    padding-right: 1.5rem !important;
+    max-width: 1600px;
+}
+
+
+/* Reduce vertical spacing between components */
+
+[data-testid="stMain"] [data-testid="stVerticalBlock"] {
+    gap: 0.75rem !important;
+}
+
+
+/* Compact page headings */
+
+h1 {
+    font-size: 28px !important;
+    line-height: 1.25 !important;
+    margin: 0 !important;
+    padding: 0 0 4px 0 !important;
+}
+
+h2 {
+    font-size: 22px !important;
+    line-height: 1.3 !important;
+    margin: 0 !important;
+    padding: 4px 0 !important;
+}
+
+h3 {
+    font-size: 18px !important;
+    line-height: 1.3 !important;
+    margin: 0 !important;
+    padding: 4px 0 !important;
+}
+
+
+/* Improve caption readability */
+
+[data-testid="stCaptionContainer"] p {
+    color: #94A3B8 !important;
+    font-size: 13px !important;
+    line-height: 1.5 !important;
+    margin: 0 !important;
+}
+
+
+/* Reduce divider spacing */
+
+[data-testid="stMain"] hr {
+    margin: 8px 0 !important;
+    padding: 0 !important;
+    border: none;
+    border-top: 1px solid var(--border);
+}
+
+
+/* Compact page header */
+
+.page-header {
+    margin: 0 0 8px 0 !important;
+    padding: 0 !important;
+}
+
+.page-title {
+    margin: 0 0 4px 0 !important;
+    font-size: 28px;
+}
+
+.page-description {
+    margin: 0 !important;
+    padding: 0 !important;
+    color: var(--text-secondary);
+}
+
+
+/* Compact input labels */
+
+[data-testid="stWidgetLabel"] {
+    margin-bottom: 3px !important;
+    min-height: auto !important;
+}
+
+[data-testid="stWidgetLabel"] p {
+    font-size: 13px !important;
+    margin: 0 !important;
+}
+
+
+/* Compact text inputs */
+
+[data-testid="stTextInput"] input {
+    min-height: 38px;
+    font-size: 14px;
+}
+
+
+/* Compact file uploader */
+
+[data-testid="stFileUploaderDropzone"] {
+    padding: 14px 16px !important;
+    min-height: auto !important;
+    border-radius: 9px;
+}
+
+
+/* Compact expanders */
+
+[data-testid="stExpander"] summary {
+    padding: 10px 14px !important;
+    min-height: 40px !important;
+}
+
+
+/* Compact buttons */
+
+.stButton > button,
+.stDownloadButton > button,
+.stFormSubmitButton > button {
+    min-height: 36px !important;
+    padding: 7px 14px !important;
+    font-size: 13px !important;
+}
+
+
+/* Compact metric cards */
+
+[data-testid="stMetric"] {
+    padding: 12px 14px !important;
+    min-height: 80px !important;
+}
+
+[data-testid="stMetricValue"] {
+    font-size: 24px !important;
+}
+
+
+/* Compact bordered containers */
+
+[data-testid="stVerticalBlockBorderWrapper"] {
+    border-radius: 10px;
+}
+
+
+/* Compact tabs */
+
+.stTabs [data-baseweb="tab"] {
+    min-height: 38px !important;
+    padding: 8px 12px !important;
+}
+
+.stTabs [data-baseweb="tab-panel"] {
+    padding-top: 10px !important;
+}
+
+
+/* Compact footer */
+
+.footer,
+.app-footer,
+.dashboard-footer {
+    margin-top: 12px !important;
+    padding: 10px 0 !important;
+}
+
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+
+    [data-testid="stMainBlockContainer"],
+    .main .block-container {
+        padding-top: 3.5rem !important;
+        padding-left: 1rem !important;
+        padding-right: 1rem !important;
+    }
+
+    [data-testid="stMain"] [data-testid="stVerticalBlock"] {
+        gap: 0.6rem !important;
+    }
+
+    h1 {
+        font-size: 23px !important;
+    }
+
+    h2 {
+        font-size: 20px !important;
+    }
+
+    h3 {
+        font-size: 17px !important;
+    }
+
+    [data-testid="stFileUploaderDropzone"] {
+        padding: 12px !important;
+    }
+}
+
+
+
+/* ==================================================
+   38. BALANCED GLOBAL DASHBOARD LAYOUT
+================================================== */
+
+/* Main content margins */
+
+[data-testid="stMainBlockContainer"],
+[data-testid="stMain"] .block-container,
+.main .block-container {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 1500px;
+    margin: 0 auto !important;
+
+    padding-top: 4rem !important;
+    padding-bottom: 2rem !important;
+    padding-left: 2.5rem !important;
+    padding-right: 2.5rem !important;
+}
+
+
+/* Comfortable component spacing */
+
+[data-testid="stMain"] [data-testid="stVerticalBlock"] {
+    gap: 1rem !important;
+}
+
+
+/* Page headings */
+
+[data-testid="stMain"] h1 {
+    font-size: 30px !important;
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 0;
+    padding: 0 0 6px 0;
+}
+
+[data-testid="stMain"] h2 {
+    font-size: 23px !important;
+    font-weight: 650;
+    line-height: 1.4;
+    padding: 6px 0;
+}
+
+[data-testid="stMain"] h3 {
+    font-size: 19px !important;
+    font-weight: 600;
+    line-height: 1.4;
+    padding: 6px 0;
+}
+
+
+/* Readable captions */
+
+[data-testid="stCaptionContainer"],
+[data-testid="stCaptionContainer"] p {
+    color: #94A3B8 !important;
+    font-size: 14px !important;
+    line-height: 1.6;
+}
+
+
+/* Custom page header */
+
+.page-header {
+    margin-bottom: 14px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--border);
+}
+
+.page-title {
+    color: var(--text-primary);
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 8px;
+}
+
+.page-description {
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* Balanced section dividers */
+
+[data-testid="stMain"] hr {
+    margin: 12px 0 !important;
+    border: none;
+    border-top: 1px solid var(--border);
+}
+
+
+/* Input labels */
+
+[data-testid="stWidgetLabel"] {
+    margin-bottom: 6px;
+}
+
+[data-testid="stWidgetLabel"] p {
+    font-size: 14px !important;
+    font-weight: 550;
+}
+
+
+/* Input fields */
+
+[data-testid="stTextInput"] input {
+    min-height: 42px;
+    font-size: 14px;
+}
+
+
+/* File uploader */
+
+[data-testid="stFileUploaderDropzone"] {
+    padding: 20px !important;
+    border-radius: 10px;
+}
+
+
+/* Expanders */
+
+[data-testid="stExpander"] summary {
+    padding: 12px 16px !important;
+    min-height: 44px;
+}
+
+
+/* Buttons */
+
+.stButton > button,
+.stDownloadButton > button,
+.stFormSubmitButton > button {
+    min-height: 40px;
+    padding: 9px 16px;
+    font-size: 14px;
+    border-radius: 8px;
+}
+
+
+/* Metric cards */
+
+[data-testid="stMetric"] {
+    padding: 16px 18px;
+    min-height: 95px;
+}
+
+[data-testid="stMetricValue"] {
+    font-size: 26px !important;
+}
+
+
+/* Bordered containers */
+
+[data-testid="stVerticalBlockBorderWrapper"] {
+    border-radius: 12px;
+}
+
+
+/* Tabs */
+
+.stTabs [data-baseweb="tab"] {
+    min-height: 42px;
+    padding: 10px 14px;
+}
+
+.stTabs [data-baseweb="tab-panel"] {
+    padding-top: 14px;
+}
+
+
+/* Footer */
+
+.app-footer {
+    margin-top: 24px;
+    padding: 16px 0;
+    border-top: 1px solid var(--border);
+    text-align: center;
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.footer-disclaimer {
+    max-width: 950px;
+    margin: 6px auto 0;
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+
+/* Tablet layout */
+
+@media (max-width: 1024px) {
+
+    [data-testid="stMainBlockContainer"],
+    [data-testid="stMain"] .block-container,
+    .main .block-container {
+        padding-left: 1.75rem !important;
+        padding-right: 1.75rem !important;
+    }
+}
+
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+
+    [data-testid="stMainBlockContainer"],
+    [data-testid="stMain"] .block-container,
+    .main .block-container {
+        padding-top: 3.5rem !important;
+        padding-left: 1rem !important;
+        padding-right: 1rem !important;
+    }
+
+    .page-title {
+        font-size: 24px;
+    }
+
+    .page-description {
+        font-size: 13px;
+    }
+
+    [data-testid="stMain"] h1 {
+        font-size: 24px !important;
+    }
+
+    [data-testid="stMain"] h2 {
+        font-size: 21px !important;
+    }
+
+    [data-testid="stFileUploaderDropzone"] {
+        padding: 14px !important;
+    }
+}
+
