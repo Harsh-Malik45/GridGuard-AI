@@ -1,4 +1,4 @@
-# Virtual environment
+# Virtual environments
 venv/
 .venv/
 env/
@@ -6,21 +6,26 @@ env/
 # Python cache
 __pycache__/
 *.pyc
+.pytest_cache/
 
 # Jupyter checkpoints
 .ipynb_checkpoints/
 
 # Raw and processed datasets
-data/raw/*
-data/processed/*
+data/raw/
+data/processed/
 
-# Trained models
+# Trained model artifacts
 *.pkl
 *.joblib
+
+# Required production model
+!models/phase6/full/f1c0a0465ba049febd4f/inference.joblib
 
 # Private configuration
 .env
 .env.*
+!.env.example
 
 # IDE configuration
 .vscode/
@@ -29,28 +34,22 @@ data/processed/*
 *.log
 *.tmp
 
-# Cross-validation cache
-data/processed/cv_cache/
-
-# Individual consumer predictions
-data/processed/model_oof_predictions.pkl.gz
-
-# Temporary experiment checkpoint
+# Temporary experiment checkpoints
 reports/cv_results_checkpoint.csv
 
 # Private consumer-level predictions
 reports/phase7/predictions/
 
-# Python cache
-__pycache__/
-*.pyc
+# Private historical consumer samples
+frontend/sample_data/flagged_consumer.csv
+frontend/sample_data/bulk_flagged_demo.csv
 
-# Virtual environments
-venv/
-.venv/
+# Local databases
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
 
-# Jupyter checkpoints
-.ipynb_checkpoints/
-
-# Private configuration
-.env
+# Operating system files
+.DS_Store
+Thumbs.db
