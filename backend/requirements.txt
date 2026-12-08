@@ -1,0 +1,26 @@
+
+# Core data processing
+numpy==2.5.1
+pandas==3.0.5
+scipy==1.18.1
+
+# Machine learning
+scikit-learn==1.9.1
+imbalanced-learn==0.14.2
+lightgbm==4.7.0
+joblib==1.6.0
+
+# Explainable AI
+shap==0.54.1
+
+# FastAPI backend
+fastapi==0.135.2
+uvicorn==0.42.0
+pydantic==2.12.5
+python-multipart==0.0.22
+starlette==1.0.0
+anyio==4.13.0
+
+# HTTP communication
+httpx==0.29.0
+requests==2.34.2

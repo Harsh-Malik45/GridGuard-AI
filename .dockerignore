@@ -1,0 +1,95 @@
+
+# ==========================================
+# GridGuard AI - Docker Ignore Configuration
+# ==========================================
+
+# Git repository
+.git/
+.gitignore
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/.pytest_cache/
+
+# Jupyter notebooks and checkpoints
+notebooks/
+**/.ipynb_checkpoints/
+**/*.ipynb
+
+# Raw and processed datasets
+data/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Private environment configuration
+.env
+.env.*
+**/.env
+**/.env.*
+**/.streamlit/secrets.toml
+
+# Temporary files
+**/*.log
+**/*.tmp
+
+# Automated tests
+tests/
+backend/tests/
+
+# Frontend demo data and generators
+frontend/sample_data/
+frontend/utils/generate_*.py
+
+# Model artifacts
+models/**
+
+# Required production model
+!models/phase6/
+!models/phase6/full/
+!models/phase6/full/f1c0a0465ba049febd4f/
+!models/phase6/full/f1c0a0465ba049febd4f/inference.joblib
+!models/phase6/full/f1c0a0465ba049febd4f/metadata.json
+
+# Reports: exclude by default
+reports/**
+
+# Required model evaluation artifacts
+!reports/phase7/
+!reports/phase7/metrics/
+!reports/phase7/metrics/final_test_metrics.json
+!reports/phase7/metrics/calibration_summary.json
+!reports/phase7/metrics/operational_analysis.json
+
+# Required explainability artifacts
+!reports/phase8/
+!reports/phase8/metrics/
+!reports/phase8/metrics/global_shap_importance.csv
+!reports/phase8/metrics/group_shap_importance.csv
+
+# Required production inference artifacts
+!reports/phase9/
+!reports/phase9/production_metadata.json
+!reports/phase9/benchmark_summary.json
+
+# Development dependencies
+requirements-dev.txt
+requirements-backup.txt
+
+# Local databases
+**/*.db
+**/*.db-wal
+**/*.db-shm
+**/*.db-journal
+
+# Operating system files
+**/.DS_Store
+**/Thumbs.db

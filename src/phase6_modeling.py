@@ -16,7 +16,8 @@ from sklearn.metrics import (average_precision_score, brier_score_loss, log_loss
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
 from threadpoolctl import threadpool_limits
-from xgboost import XGBClassifier
+
+
 
 from src.feature_engineering import extract_features_in_batches
 
@@ -51,29 +52,62 @@ def feature_preprocessor():
     ])
 
 
+
 def model_for(name, params, y, strategy, seed):
     """Use fold-specific weights and disable evaluation-driven early stopping."""
+
     ratio = np.count_nonzero(y == 0) / np.count_nonzero(y == 1)
+
     if name == "LightGBM":
-        defaults = dict(n_estimators=150, learning_rate=.1, num_leaves=31,
-                        subsample_freq=1, verbosity=-1, n_jobs=2)
+        defaults = dict(
+            n_estimators=150,
+            learning_rate=.1,
+            num_leaves=31,
+            subsample_freq=1,
+            verbosity=-1,
+            n_jobs=2
+        )
+
         if strategy == "weight":
             defaults["class_weight"] = {0: 1., 1: ratio}
+
         cls = LGBMClassifier
+
     elif name == "XGBoost":
-        defaults = dict(n_estimators=150, learning_rate=.1, max_depth=5,
-                        subsample=.8, colsample_bytree=.8, tree_method="hist",
-                        eval_metric="logloss", n_jobs=2)
+        # Lazy import: required only during XGBoost training
+        from xgboost import XGBClassifier
+
+        defaults = dict(
+            n_estimators=150,
+            learning_rate=.1,
+            max_depth=5,
+            subsample=.8,
+            colsample_bytree=.8,
+            tree_method="hist",
+            eval_metric="logloss",
+            n_jobs=2
+        )
+
         if strategy == "weight":
             defaults["scale_pos_weight"] = ratio
+
         cls = XGBClassifier
+
     elif name == "HistGradientBoosting":
-        defaults = dict(max_iter=150, learning_rate=.1, early_stopping=False)
+        defaults = dict(
+            max_iter=150,
+            learning_rate=.1,
+            early_stopping=False
+        )
+
         if strategy == "weight":
             defaults["class_weight"] = {0: 1., 1: ratio}
+
         cls = HistGradientBoostingClassifier
+
     else:
         raise ValueError(f"Unknown model: {name}")
+
     return cls(random_state=seed, **(defaults | params))
 
 

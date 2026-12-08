@@ -53,3 +53,8 @@ frontend/sample_data/bulk_flagged_demo.csv
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Environment configuration
+.env
+.env.*
+!.env.example
